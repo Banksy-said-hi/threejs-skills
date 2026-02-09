@@ -25,6 +25,8 @@ Or add as a submodule:
 git submodule add https://github.com/pinkforest/threejs-playground.git
 ```
 
+**Important:** After copying the skill files, you must reference them as context in your `claude.md` file for Claude Code to use them effectively.
+
 ## Skills Included
 
 | Skill                      | Description                                                             |
